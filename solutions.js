@@ -13,8 +13,3 @@ Array.prototype.sameStructureAs = function (other) {
 
   return true;
 };
-
-// Example usage
-console.log([1, 2, 3].sameStructureAs([1, 2, 3])); // true
-console.log([1, [2]].sameStructureAs([1, [2]])); // true
-console.log([1, [2]].sameStructureAs([1, 2])); // false
